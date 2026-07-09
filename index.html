@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Álvaro Castela | Castela Imobiliária</title>
+<meta name="description" content="Consultoria imobiliária especializada em Lisboa e arredores, por Álvaro Castela.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <img src="images/logo-header.png" alt="Castela Imobiliária Real Estate">
+    </a>
+
+    <nav class="main-nav">
+      <a href="#top" class="nav-link active">INÍCIO</a>
+      <a href="#destaques" class="nav-link">PROPRIEDADES</a>
+      <a href="#servicos" class="nav-link">SERVIÇOS</a>
+      <a href="#sobre" class="nav-link nowrap">SOBRE NÓS</a>
+      <a href="#destaques" class="nav-link">NOTÍCIAS</a>
+      <a href="#footer" class="nav-link">CONTACTOS</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#" class="cta-btn">AVALIAR IMÓVEL</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18"></path><path d="M3 12h18"></path><path d="M3 18h18"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" hidden>
+    <a href="#top" class="mobile-nav-link">INÍCIO</a>
+    <a href="#destaques" class="mobile-nav-link">PROPRIEDADES</a>
+    <a href="#servicos" class="mobile-nav-link">SERVIÇOS</a>
+    <a href="#sobre" class="mobile-nav-link">SOBRE NÓS</a>
+    <a href="#destaques" class="mobile-nav-link">NOTÍCIAS</a>
+    <a href="#footer" class="mobile-nav-link mobile-nav-last">CONTACTOS</a>
+  </nav>
+</header>
+
+<!-- ===================== HERO (quote overlaid on full-bleed carousel) ===================== -->
+<section id="top" class="hero">
+  <div class="hero-bg-tint"></div>
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide" style="background-image:url(images/prop-4.png)"></div>
+    <div class="hero-slide" style="background-image:url(images/prop-1.png)"></div>
+    <div class="hero-slide" style="background-image:url(images/prop-3.png)"></div>
+    <div class="hero-slide" style="background-image:url(images/prop-2.png)"></div>
+  </div>
+  <div class="hero-scrim"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow-row">
+      <span class="hero-rule"></span>
+      <span class="hero-eyebrow">Consultoria Imobiliária</span>
+      <span class="hero-rule"></span>
+    </div>
+    <h1 class="serif hero-quote">&ldquo;Cada cliente é um caso e cada casa tem o seu cliente.&rdquo;</h1>
+    <div class="hero-attribution">— Álvaro Castela</div>
+  </div>
+  <button class="hero-arrow hero-arrow-left" id="heroPrev" aria-label="Anterior">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg>
+  </button>
+  <button class="hero-arrow hero-arrow-right" id="heroNext" aria-label="Seguinte">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg>
+  </button>
+  <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<!-- ===================== SOBRE MIM ===================== -->
+<section id="sobre" class="about">
+  <div class="about-inner">
+    <div class="about-grid">
+      <div class="about-photo-wrap">
+        <img src="images/alvaro.png" alt="Álvaro Castela" class="about-photo">
+      </div>
+      <div class="about-text">
+        <div class="eyebrow">Sobre mim</div>
+        <h2 class="serif about-title">Álvaro Castela</h2>
+        <div class="about-subtitle">Consultor Imobiliário · Lisboa</div>
+        <p class="about-bio">Depois de uma carreira internacional em gestão e vendas, dediquei-me ao imobiliário com uma missão simples: encontrar a casa certa para cada pessoa. Acompanho compradores e proprietários em cada passo — com rigor, discrição e total transparência.</p>
+        <a href="#footer" class="btn-solid">FALAR COM ÁLVARO</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GOOGLE REVIEWS ===================== -->
+<section id="avaliacoes" class="reviews">
+  <div class="reviews-inner">
+    <div class="reviews-badge-row">
+      <svg width="26" height="26" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"></path><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.99.66-2.26 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.85C3.99 20.53 7.7 23 12 23z"></path><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22z"></path><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.85C6.71 7.31 9.14 5.38 12 5.38z"></path></svg>
+      <span class="reviews-eyebrow">Avaliações Google</span>
+    </div>
+    <div class="reviews-stars">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#e8b923" stroke="#e8b923" stroke-width="1"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4 5.9 20.6l1.3-6.6-4.9-4.6 6.6-.8Z"></path></svg>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#e8b923" stroke="#e8b923" stroke-width="1"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4 5.9 20.6l1.3-6.6-4.9-4.6 6.6-.8Z"></path></svg>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#e8b923" stroke="#e8b923" stroke-width="1"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4 5.9 20.6l1.3-6.6-4.9-4.6 6.6-.8Z"></path></svg>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#e8b923" stroke="#e8b923" stroke-width="1"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4 5.9 20.6l1.3-6.6-4.9-4.6 6.6-.8Z"></path></svg>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#e8b923" stroke="#e8b923" stroke-width="1"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4 5.9 20.6l1.3-6.6-4.9-4.6 6.6-.8Z"></path></svg>
+    </div>
+    <p class="serif reviews-quote">A confiança de quem já confiou a sua casa a Álvaro Castela é o maior activo deste trabalho.</p>
+    <a href="https://maps.app.goo.gl/5PcLJGAgTEAof9nY7" target="_blank" rel="noopener" class="btn-solid btn-with-icon">
+      VER AVALIAÇÕES NO GOOGLE
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== FEATURED ===================== -->
+<section id="destaques" class="featured">
+  <div class="featured-head">
+    <div>
+      <div class="eyebrow">Destaques</div>
+      <h2 class="serif featured-title">Imóveis em Destaque</h2>
+    </div>
+    <a href="#" class="featured-viewall">VER TODOS OS IMÓVEIS
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+    </a>
+  </div>
+
+  <div class="featured-grid">
+
+    <div class="property-card">
+      <div class="property-media">
+        <span class="property-badge">EXCLUSIVO</span>
+        <span class="property-label">moradia</span>
+      </div>
+      <div class="property-body">
+        <h3 class="property-title">Moradia T4 com Piscina</h3>
+        <div class="property-loc">Cascais, Lisboa</div>
+        <div class="property-stats">
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"></path><path d="M2 9h18a2 2 0 0 1 2 2v9"></path><path d="M2 16h20"></path><path d="M6 9V6h9"></path></svg>4</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V6a2 2 0 0 1 4 0"></path><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"></path><path d="M7 19l-1 2"></path><path d="M18 19l1 2"></path></svg>5</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"></rect><path d="M8 3v3M3 8h3M21 8h-3M8 21v-3"></path></svg>320 m²</span>
+        </div>
+        <div class="serif property-price">€1.750.000</div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-media">
+        <span class="property-badge">NOVO</span>
+        <span class="property-label">apartamento</span>
+      </div>
+      <div class="property-body">
+        <h3 class="property-title">Apartamento T3</h3>
+        <div class="property-loc">Parque das Nações, Lisboa</div>
+        <div class="property-stats">
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"></path><path d="M2 9h18a2 2 0 0 1 2 2v9"></path><path d="M2 16h20"></path><path d="M6 9V6h9"></path></svg>3</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V6a2 2 0 0 1 4 0"></path><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"></path><path d="M7 19l-1 2"></path><path d="M18 19l1 2"></path></svg>2</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"></rect><path d="M8 3v3M3 8h3M21 8h-3M8 21v-3"></path></svg>145 m²</span>
+        </div>
+        <div class="serif property-price">€780.000</div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-media">
+        <span class="property-badge">EXCLUSIVO</span>
+        <span class="property-label">penthouse</span>
+      </div>
+      <div class="property-body">
+        <h3 class="property-title">Penthouse T4</h3>
+        <div class="property-loc">Estrela, Lisboa</div>
+        <div class="property-stats">
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"></path><path d="M2 9h18a2 2 0 0 1 2 2v9"></path><path d="M2 16h20"></path><path d="M6 9V6h9"></path></svg>4</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V6a2 2 0 0 1 4 0"></path><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"></path><path d="M7 19l-1 2"></path><path d="M18 19l1 2"></path></svg>3</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"></rect><path d="M8 3v3M3 8h3M21 8h-3M8 21v-3"></path></svg>210 m²</span>
+        </div>
+        <div class="serif property-price">€1.350.000</div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-media">
+        <span class="property-badge">NOVO</span>
+        <span class="property-label">apartamento</span>
+      </div>
+      <div class="property-body">
+        <h3 class="property-title">Apartamento T2</h3>
+        <div class="property-loc">Alcántara, Lisboa</div>
+        <div class="property-stats">
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"></path><path d="M2 9h18a2 2 0 0 1 2 2v9"></path><path d="M2 16h20"></path><path d="M6 9V6h9"></path></svg>2</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V6a2 2 0 0 1 4 0"></path><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"></path><path d="M7 19l-1 2"></path><path d="M18 19l1 2"></path></svg>2</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"></rect><path d="M8 3v3M3 8h3M21 8h-3M8 21v-3"></path></svg>95 m²</span>
+        </div>
+        <div class="serif property-price">€520.000</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="servicos" class="services">
+  <div class="services-inner">
+    <div class="services-eyebrow">Os nossos serviços</div>
+    <h2 class="serif services-title">Soluções imobiliárias à sua medida</h2>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-card-top">
+          <span class="serif service-num">01</span>
+          <span class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6eeec" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V20h14V9.5"></path></svg></span>
+        </div>
+        <h3 class="serif service-title">Compra e Venda</h3>
+        <div class="service-rule"></div>
+        <p class="service-desc">Acompanho todo o processo de compra ou venda do seu imóvel, com segurança e transparência.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-top">
+          <span class="serif service-num">02</span>
+          <span class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6eeec" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"></path><path d="M4 21h16"></path><path d="M9.5 7h1M9.5 11h1M13.5 7h1M13.5 11h1"></path></svg></span>
+        </div>
+        <h3 class="serif service-title">Investimento</h3>
+        <div class="service-rule"></div>
+        <p class="service-desc">Identifico as melhores oportunidades de investimento com rentabilidade sustentada.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-top">
+          <span class="serif service-num">03</span>
+          <span class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6eeec" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="m10.6 12.4 8-8"></path><path d="m16 6 2 2"></path></svg></span>
+        </div>
+        <h3 class="serif service-title">Arrendamento</h3>
+        <div class="service-rule"></div>
+        <p class="service-desc">Soluções de arrendamento residencial e comercial com acompanhamento personalizado.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-top">
+          <span class="serif service-num">04</span>
+          <span class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e6eeec" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"></path><path d="m8 14 3-3 3 2 4.5-6"></path><path d="M18 5h3v3"></path></svg></span>
+        </div>
+        <h3 class="serif service-title">Avaliação de Imóveis</h3>
+        <div class="service-rule"></div>
+        <p class="service-desc">Avaliações precisas e realistas para decisões informadas e estratégicas.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer id="footer" class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-white.png" alt="Castela Imobiliária Real Estate" class="footer-logo">
+        <p class="footer-blurb">Consultoria imobiliária especializada em Lisboa e arredores, por Álvaro Castela.</p>
+      </div>
+
+      <div>
+        <div class="footer-heading">Navegação</div>
+        <div class="footer-links">
+          <a href="#top">Início</a>
+          <a href="#destaques">Propriedades</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre Nós</a>
+          <a href="#footer">Contactos</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-heading">Contactos</div>
+        <div class="footer-contacts">
+          <div class="footer-contact-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="footer-contact-icon"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Av. da República, 50<br>1050-196 Lisboa, Portugal</span>
+          </div>
+          <div class="footer-contact-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="footer-contact-icon"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg>
+            <span>+351 910 123 456</span>
+          </div>
+          <div class="footer-contact-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="footer-contact-icon"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+            <span>geral@alvarocastela.pt</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-heading">Siga-nos</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="footer-social-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="#" aria-label="Instagram" class="footer-social-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17 6.5h.01"></path></svg></a>
+          <a href="#" aria-label="LinkedIn" class="footer-social-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle><path d="M10 21v-7M10 14a4 4 0 0 1 8 0v7"></path></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-heading">Newsletter</div>
+        <p class="footer-newsletter-text">Subscreva a nossa newsletter e receba as melhores oportunidades.</p>
+        <form class="footer-newsletter-form" onsubmit="return false">
+          <input type="email" placeholder="O seu email" required class="footer-newsletter-input" aria-label="O seu email">
+          <button type="submit" aria-label="Subscrever" class="footer-newsletter-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-copyright">© 2025 Álvaro Castela Imobiliária. Todos os direitos reservados.</span>
+      <div class="footer-legal">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos e Condições</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
